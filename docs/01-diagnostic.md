@@ -25,7 +25,7 @@
 ### **4. Why it sells badly**
 **No perceived need, distrust, free built-in alternative.**
   - 64% of US adults don't use one, and the top reason is "I'm not sure I need one" at 37% ([Security.org 2024](https://www.security.org/digital-safety/password-manager-annual-report/))
-  - Near the manager itself gets hacked ([Bitwarden 2022](https://www.statista.com/statistics/1305962/reasons-not-to-use-a-password-manager-worldwide))
+  - **Distrust:** 23% of non-users don't believe password managers are secure ([Security.org 2024](https://www.security.org/digital-safety/password-manager-annual-report/))
   - **Free rival:** most rely on browser autofill, about 1 in 4 use a dedicated one ([Bitdefender 2025](https://www.bitdefender.com/en-us/blog/hotforsecurity/how-to-manage-passwords-we-ask-netizens-survey))
   - But 75%+ of non-users are open to one if usable, secure and affordable ([Security.org 2024](https://www.security.org/digital-safety/password-manager-annual-report/))
 
